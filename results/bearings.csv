@@ -1,0 +1,5 @@
+convention,mile,gap_km,midpoint_km,second_GSI_km,ray_km,reciprocal_km,rms_deg
+true,nautical,18.43616,9.35288,11.19542,18.46722,18.84032,19.14987
+true,statute,18.99157,10.57288,10.57288,18.46722,18.84032,19.14987
+1917 magnetic,nautical,1.26374,3.42958,10.14054,2.81073,3.04493,2.87349
+1917 magnetic,statute,8.02801,6.82327,6.82327,2.81073,3.04493,2.87349

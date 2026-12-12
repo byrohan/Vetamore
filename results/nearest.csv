@@ -1,0 +1,4 @@
+estimate,inventory_size,same_site,closest_km,next_km,closest_ukho_record_km
+Bearing intersection,608,True,2.81073,10.75341,2.69984
+Reciprocal bearings,608,True,3.04493,10.52321,2.98351
+Endpoint midpoint,608,True,3.42958,10.14054,3.12620
